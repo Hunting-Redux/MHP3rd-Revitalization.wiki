@@ -6,7 +6,7 @@
 <br/>
 [[Weapons]]
 <br/>
-[[Armors]]
+[[Armor]]
 <br/>
 [[Quests]]
 <br/>
