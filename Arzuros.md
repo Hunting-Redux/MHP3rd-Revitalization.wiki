@@ -1,1 +1,1 @@
-![Weakness Chart](https://github.com/Hunting-Redux/MHP3rd-Revitalization/blob/master/Wiki/Weakness_Charts/Arzuros.png)
+![Weakness Chart](https://github.com/Hunting-Redux/MHP3rd-Revitalization/blob/master/Wiki/Weakness_Charts/Arzuros.png "Weakness Chart")
