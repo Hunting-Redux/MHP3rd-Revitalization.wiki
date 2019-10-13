@@ -29,6 +29,16 @@
 [Guild 7★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-7)
 <br/>
 [Guild 8★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-8)
+<br/>
+[Basic Training](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#basic-training)
+<br/>
+[Group Training](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#group-training)
+<br/>
+[Weapon Usage](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#weapon-usage)
+<br/>
+[Hot Spring](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#hot-spring)
+<br/>
+[Drink](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#drink)
 
 ## Village 1★ 
 [Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
