@@ -1,6 +1,6 @@
 
-Quick Navigate: 
-<br/>
+### Quick Navigate: 
+
 [Start](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
 <br/>
 [Weapons](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mhp3rd-weapons)
