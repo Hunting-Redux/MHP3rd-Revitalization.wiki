@@ -1,5 +1,19 @@
 # MHP3rd Quests
 
+### Quick Navigate:
+
+[Village 1★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-1)
+<br/>
+[Village 2★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-2)
+<br/>
+[Village 3★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-3)
+<br/>
+[Village 4★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-4)
+<br/>
+[Village 5★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-5)
+<br/>
+[Village 6★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-6)
+
 ## Village 1★
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
