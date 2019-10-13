@@ -13,5 +13,8 @@ Use the links below or to the right to navigate the wiki.
 ## Armor
 [Here](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Armor) you can find all the armor in the game.
 
+## Monsters
+[Here](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monster) you can find all the monsters in the game.
+
 ## Quests
 [Here](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests) you can find all the quests in the game.
