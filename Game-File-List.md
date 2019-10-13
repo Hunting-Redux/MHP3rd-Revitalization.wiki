@@ -10,6 +10,9 @@
 <br/>
 [Misc](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#misc-work-in-progress)
 
+# Armor & Customization
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
+
 | File ID | Description |
 | ----- | ----- |
 | 0017 | Main text strings |
@@ -44,6 +47,8 @@
 | ... | ... |
 
 # MHP3rd Weapons
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
+
 |File ID | Description |
 | --- | --- |
 | 1490-1529 | Weapons - GS |
@@ -67,6 +72,7 @@
 | ... | ... |
 
 # MHP3rd Quests
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
 
 ## Village 1★
 | Quest IDs | Quest Title (Locale #★) |
@@ -492,6 +498,8 @@
 | ... | ... |
 
 ## Quest String Tables
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
+
 | File ID | Description |
 | --- | --- |
 | ... | ... |
@@ -500,6 +508,8 @@
 | ... | ... |
 
 # Misc (Work in progress)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
+
 |File ID | Description |
 | --- | --- |
 | 4075-4085 | UI/GUI |
