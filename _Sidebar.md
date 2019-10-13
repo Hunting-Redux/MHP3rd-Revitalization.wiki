@@ -1,4 +1,4 @@
-[[Home]]
+# [[Home]]
 <br/>
 [[Game File List]]
 <br/>
