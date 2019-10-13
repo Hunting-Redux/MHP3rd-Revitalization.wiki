@@ -2,6 +2,9 @@
 
 ### Quick Navigate:
 
+<details>
+  <summary>Village Quests</summary>
+
 [Village 1★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-1)
 <br/>
 [Village 2★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-2)
@@ -13,7 +16,12 @@
 [Village 5★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-5)
 <br/>
 [Village 6★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-6)
-<br/>
+
+</details>
+
+<details>
+  <summary>Guild Quests</summary>
+
 [Guild 1★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-1)
 <br/>
 [Guild 2★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-2)
@@ -29,16 +37,26 @@
 [Guild 7★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-7)
 <br/>
 [Guild 8★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-8)
-<br/>
+</details>
+
+<details>
+  <summary>Training Quests</summary>
+
 [Basic Training](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#basic-training)
 <br/>
 [Group Training](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#group-training)
 <br/>
 [Weapon Usage](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#weapon-usage)
 <br/>
+</details>
+
+<details>
+  <summary>Hot Spring & Drink Quests</summary>
+
 [Hot Spring](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#hot-spring)
 <br/>
 [Drink](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#drink)
+</details>
 
 ## Village 1★ 
 [Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
