@@ -13,6 +13,22 @@
 [Village 5★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-5)
 <br/>
 [Village 6★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#village-6)
+<br/>
+[Guild 1★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-1)
+<br/>
+[Guild 2★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-2)
+<br/>
+[Guild 3★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-3)
+<br/>
+[Guild 4★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-4)
+<br/>
+[Guild 5★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-5)
+<br/>
+[Guild 6★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-6)
+<br/>
+[Guild 7★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-7)
+<br/>
+[Guild 8★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-8)
 
 ## Village 1★
 | File IDs | Quest Title (Locale #★) |
