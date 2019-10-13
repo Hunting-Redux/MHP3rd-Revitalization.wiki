@@ -1,12 +1,12 @@
 # [[Home]]
 <br/>
-[[Game File List]]
+## [[Game File List]]
 <br/>
-[[Items]]
+## [[Items]]
 <br/>
-[[Weapons]]
+## [[Weapons]]
 <br/>
-[[Armor]]
+## [[Armor]]
 <br/>
-[[Quests]]
+## [[Quests]]
 <br/>
