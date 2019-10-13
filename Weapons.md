@@ -1,3 +1,5 @@
+
+# Switch Axe
 | Name | Model  | Rarity  | Sell Price  | Craft Price  | Buy Price  | Sharpness  | Damage  | Defense  | Affinity  | Element  | Elemental Atk  | Ailment  | Ailment Atk  | Slots  | Variable |
 | ---  | ---  | ---  | ---  | ---  | ---  | ---  | ---  | ---  | ---  |  ---  | ---  | ---  | ---  | ---  | --- |
 | Old Yukumo Switchaxe | MHP3-Switch Axe Render 6.png  | RARE-1 | 300| 450| 900 | MHP3-Sharpness Bar-9.png | 50| 0| 0 | None | 0 | None | 0 | 0 Slots  | Power Phial |
