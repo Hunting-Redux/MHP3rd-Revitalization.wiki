@@ -8,3 +8,4 @@
 | 1st  | 12 sec. | 20 sec. | 15 sec. | 20 sec. |
 | 2nd  | 7 sec.  | 15 sec. | 8 sec.  | 10 sec. |
 | 3rd+ | 5 sec.  | 10 sec. | 8 sec.  | 8 sec.  |
+
