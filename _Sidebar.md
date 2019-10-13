@@ -8,4 +8,6 @@
 
 ### [[Armor]]
 
+### [[Monsters]]
+
 ### [[Quests]]
