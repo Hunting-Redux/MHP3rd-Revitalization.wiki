@@ -30,7 +30,9 @@
 <br/>
 [Guild 8★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#guild-8)
 
-## Village 1★
+## Village 1★ 
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 2843 | [[P3 Quest: Harvest 'Shroom (Village 1★)]] |
@@ -41,6 +43,8 @@
 | ... | ... |
 
 ## Village 2★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 2907 | [[P3 Quest: Harvest Tour: Misty Peaks (Village 2★)]] |
@@ -64,6 +68,8 @@
 | ... | ... |
 
 ## Village 3★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 2971 | [[P3 Quest: Harvest Tour: Deserted Island (Village 3★)]] |
@@ -88,6 +94,8 @@
 | ... | ... |
 
 ## Village 4★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3035 | [[P3 Quest: Harvest Tour: Volcano (Village 4★)]] |
@@ -110,6 +118,8 @@
 | ... | ... |
 
 ## Village 5★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3099 | [[P3 Quest: Howl at the Moon (Village 5★)]] |
@@ -132,6 +142,8 @@
 | ... | ... |
 
 ## Village 6★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3163 | [[P3 Quest: Hammer Time (Village 6★)]] |
@@ -153,6 +165,8 @@
 | ... | ... |
 
 ## Guild 1★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3227 | [[P3 Quest: Arzuros Erosion (Guild 1★)]] |
@@ -167,6 +181,8 @@
 | ... | ... |
 
 ## Guild 2★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3291 | [[P3 Quest: Violent Carnival (Guild 2★)]] |
@@ -184,6 +200,8 @@
 | ... | ... |
 
 ## Guild 3★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3355 | [[P3 Quest: Harvest Tour: Misty Peaks (Guild 3★)]] |
@@ -208,6 +226,8 @@
 | ... | ... |
 
 ## Guild 4★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3419 | [[P3 Quest: Harvest Tour: Deserted Island (Guild 4★)]] |
@@ -237,6 +257,8 @@
 | ... | ... |
 
 ## Guild 5★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3483 | [[P3 Quest: Hunt Before the Hunt! (Guild 5★)]] |
@@ -264,6 +286,8 @@
 | ... | ... |
 
 ## Guild 6★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3547 | [[P3 Quest: Harvest Tour: Misty Peaks (Guild 6★)]] |
@@ -292,6 +316,8 @@
 | ... | ... |
 
 ## Guild 7★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3611 | [[P3 Quest: Harvest Tour: Tundra (Guild 7★)]] |
@@ -331,6 +357,8 @@
 | ... | ... |
 
 ## Guild 8★
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3675 | [[P3 Quest: Pair of Thunderous Roars (Guild 8★)]] |
@@ -375,6 +403,8 @@
 | ... | ... |
 
 ## Basic Training
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title |
 | --- | --- |
 | 3739 | [[P3 Quest: Basic Training - Basics ]] | 
@@ -389,6 +419,8 @@
 | 3748 | [[P3 Quest: Basic Training - Hunting 3 ]] | 
 
 ## Weapon Usage
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title |
 | --- | --- |
 | 3749 | [[P3 Quest: Sword Mastery ]] |
@@ -406,6 +438,8 @@
 | ... | ... |
 
 ## Group Training
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title |
 | --- | --- |
 | 3803 | [[P3 Quest: Arzuros Training ]] |
@@ -417,6 +451,8 @@
 | ... | ... |
 
 ## Hot Spring
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title |
 | --- | --- |
 | 3867 | [[P3 Quest: Hot Water Steamed Bullfango ]] |
@@ -429,6 +465,8 @@
 | ... | ... |
 
 ## Drink
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests#mhp3rd-quests)
+
 | File IDs | Quest Title |
 | --- | --- |
 | 3931 | [[P3 Quest: Heavy thunder, agile lightning! ]] |
