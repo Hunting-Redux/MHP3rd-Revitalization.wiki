@@ -416,6 +416,7 @@
 | 3711 | [[P3 Quest: God of Avalanche (Guild 8★)]] |
 | 3712 | [[P3 Quest: The Brilliant Darkness (Guild 8★)]] |
 | 3713 | [[P3 Quest: Rumble in the Great Desert (Guild 8★)]] |
+| 3714 | [[P3 Quest: The Dancing Storm (Guild 8★)]] |
 | ... | ... |
 
 ## Basic Training
