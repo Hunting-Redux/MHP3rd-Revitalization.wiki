@@ -9,6 +9,8 @@
 | 2nd  | 10 sec. | 15 sec. | 10 sec. | 15 sec. |
 | 3rd+ | 5 sec.  | 10 sec. | 8 sec.  | 8 sec.  |
 
+## Status Damage/Duration
+
 | Status    | Damage/Duration |
 |-----------|-----------------|
 | Sleep     | 60 sec.         |
