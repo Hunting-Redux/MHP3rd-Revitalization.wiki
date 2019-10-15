@@ -9,3 +9,11 @@
 | 2nd  | 7 sec.  | 15 sec. | 8 sec.  | 10 sec. |
 | 3rd+ | 5 sec.  | 10 sec. | 8 sec.  | 8 sec.  |
 
+## Status Damage/Duration
+
+| Status    | Damage/Duration |
+|-----------|-----------------|
+| Sleep     | 60 sec.         |
+| Paralysis | 12.5 sec.       |
+| Poison    | 155 dmg.        |
+
