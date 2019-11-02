@@ -59,7 +59,7 @@
 </details>
 
 ## Village 1★ 
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -71,7 +71,7 @@
 | ... | ... |
 
 ## Village 2★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -96,7 +96,7 @@
 | ... | ... |
 
 ## Village 3★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -122,7 +122,7 @@
 | ... | ... |
 
 ## Village 4★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -146,7 +146,7 @@
 | ... | ... |
 
 ## Village 5★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -170,7 +170,7 @@
 | ... | ... |
 
 ## Village 6★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -193,7 +193,7 @@
 | ... | ... |
 
 ## Guild 1★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -209,7 +209,7 @@
 | ... | ... |
 
 ## Guild 2★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -228,7 +228,7 @@
 | ... | ... |
 
 ## Guild 3★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -254,7 +254,7 @@
 | ... | ... |
 
 ## Guild 4★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -285,7 +285,7 @@
 | ... | ... |
 
 ## Guild 5★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -314,7 +314,7 @@
 | ... | ... |
 
 ## Guild 6★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -344,7 +344,7 @@
 | ... | ... |
 
 ## Guild 7★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -385,7 +385,7 @@
 | ... | ... |
 
 ## Guild 8★
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title (Locale #★) |
 | --- | --- |
@@ -432,7 +432,7 @@
 | ... | ... |
 
 ## Basic Training
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title |
 | --- | --- |
@@ -448,7 +448,7 @@
 | 3748 | [[P3 Quest: Basic Training - Hunting 3 ]] | 
 
 ## Weapon Usage
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title |
 | --- | --- |
@@ -467,7 +467,7 @@
 | ... | ... |
 
 ## Group Training
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title |
 | --- | --- |
@@ -480,7 +480,7 @@
 | ... | ... |
 
 ## Hot Spring
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title |
 | --- | --- |
@@ -494,7 +494,7 @@
 | ... | ... |
 
 ## Drink
-[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-quests)
+[Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#mhp3rd-extreme-quests)
 
 | File IDs | Quest Title |
 | --- | --- |
