@@ -18,3 +18,8 @@ Use the links below or to the right to navigate the wiki.
 
 ## Quests
 [Here](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests) you can find all the quests in the game.
+
+# MHP3rd Extreme
+
+## Quests
+[Here](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Quests) you can find all the quests in the game.
