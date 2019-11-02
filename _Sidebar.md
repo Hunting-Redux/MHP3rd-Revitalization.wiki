@@ -1,5 +1,7 @@
 # [[Home]]
 
+## MHP3rd
+
 ### [[Game File List]]
 
 ### [[Items]]
@@ -11,3 +13,7 @@
 ### [[Monsters]]
 
 ### [[Quests]]
+
+## MHP3rd Extreme
+
+### [[Extreme-Quests]]
