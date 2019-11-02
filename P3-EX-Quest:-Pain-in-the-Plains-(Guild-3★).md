@@ -43,9 +43,14 @@
 
 | # | Item | Quantity |
 | --- | --- | --- |
-| 1-25 | [[ Standard Supply Items (Sandy Plains) ]] | |
-| 26 | [[ Tinged Meat ]] | 1 |
-| 27 | [[ Tinged Meat ]] | 1 |
+| 1-16 | [[ Standard Supply Items ]] | |
+| 17 | [[ Normal S Lv1 ]] | 1 |
+| 18 | [[ Pellet S Lv1 ]] | 10 |
+| 19 | [[ Recov S Lv1 ]] | 5 |
+| 20 | [[ Poison Coating S ]] | 15 |
+| 21 | [[ Empty Phial ]] | 10 |
+| 22 | [[ Nulberry ]] | 2 |
+| 23 | [[ Nulberry ]] | 2 |
 
 ## Quest Rewards
 ### Reward
