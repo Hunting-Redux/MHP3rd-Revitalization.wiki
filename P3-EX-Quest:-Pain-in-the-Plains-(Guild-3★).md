@@ -2,8 +2,8 @@
 
 | Parameter | Value |
 | --- | --- |
-| Quest ID | 10304 |
-| Title | Field Trip |
+| Quest ID | 10308 |
+| Title | Pain in the Plains |
 | Locale | Guild 3★ |
 | Key Quest | false |
 | Client | Excited Teacher |
@@ -32,7 +32,7 @@
 | Small Monster |
 | --- |
 | [[ Jaggi ]] |
-| [[ Jaggia ]] |
+| [[ Delex ]] |
 
 | [[Ai Difficulty]] | |
 | --- | --- |
