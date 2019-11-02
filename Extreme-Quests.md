@@ -4,7 +4,7 @@
 
 <details>
   <summary>Village Quests</summary>
-https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#village-2
+
 [Village 1★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#village-1)
 <br/>
 [Village 2★](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Extreme-Quests#village-2)
