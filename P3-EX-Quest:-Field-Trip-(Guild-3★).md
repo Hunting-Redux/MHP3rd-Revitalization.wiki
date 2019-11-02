@@ -43,9 +43,9 @@
 
 | # | Item | Quantity |
 | --- | --- | --- |
-| 1-20 | [[ Standard Supply Items (Misty Peaks) ]] | |
-| 21 | [[ Tinged Meat ]] | 1 |
+| 1-21 | [[ Standard Supply Items (Misty Peaks) ]] | |
 | 22 | [[ Tinged Meat ]] | 1 |
+| 23 | [[ Tinged Meat ]] | 1 |
 
 ## Quest Rewards
 ### Reward
