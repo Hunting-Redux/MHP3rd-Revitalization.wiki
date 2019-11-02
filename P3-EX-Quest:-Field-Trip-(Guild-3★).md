@@ -8,7 +8,7 @@
 | Key Quest | false |
 | Client | Excited Teacher |
 | Description | My students want to watch a <br/> brave fight between a <br/> hunter and a monster. <br/> Please show them a wonderful brawl. <br/> A Great Jaggi is close by!|
-| Objective | Deliver 5 [[Royal Honey]] |
+| Objective | Hunt the [[Great Jaggi]] |
 | Failure | Reward Zero <br/> Time Over |
 | Fee | 200z |
 | Reward | 2400z |
