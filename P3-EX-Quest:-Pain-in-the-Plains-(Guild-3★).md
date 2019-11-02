@@ -43,15 +43,17 @@
 
 | # | Item | Quantity |
 | --- | --- | --- |
-| 1-16 | [[ Standard Supply Items ]] | |
-| 17-20 | [[ Cool Drink ]] | 1 |
+| 1-4 | [[ Map ]] | 1 |
+| 5-8 | [[ First-Aid Med ]] | 3 |
+| 9-12 | [[ Ration ]] | 2 |
+| 13-14 | [[ Mini Whetstone ]] | 2 |
+| 15-16 | [[ Paintball ]] | 1 |
+| 16-20 | [[ Cool Drink ]] | 1 |
 | 21 | [[ Normal S Lv1 ]] | 1 |
 | 22 | [[ Pellet S Lv1 ]] | 10 |
 | 23 | [[ Recov S Lv1 ]] | 5 |
 | 24 | [[ Poison Coating S ]] | 15 |
 | 25 | [[ Empty Phial ]] | 10 |
-| 26 | [[ Nulberry ]] | 2 |
-| 27 | [[ Nulberry ]] | 2 |
 
 ## Quest Rewards
 ### Reward
