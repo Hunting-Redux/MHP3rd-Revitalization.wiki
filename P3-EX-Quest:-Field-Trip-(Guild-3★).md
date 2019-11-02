@@ -48,13 +48,12 @@
 | 9-12 | [[ Ration ]] | 2 |
 | 13-14 | [[ Mini Whetstone ]] | 2 |
 | 15-16 | [[ Paintball ]] | 1 |
-| 16-20 | [[ Cool Drink ]] | 1 |
-| 21 | [[ Normal S Lv1 ]] | 1 |
-| 22 | [[ Pellet S Lv1 ]] | 10 |
-| 23 | [[ Recov S Lv1 ]] | 5 |
-| 24 | [[ Poison Coating S ]] | 15 |
-| 25 | [[ Empty Phial ]] | 10 |
-| 26-27 | [[ Tinged Meat ]] | 1 |
+| 17 | [[ Normal S Lv1 ]] | 1 |
+| 18 | [[ Pellet S Lv1 ]] | 10 |
+| 19 | [[ Recov S Lv1 ]] | 5 |
+| 20 | [[ Poison Coating S ]] | 15 |
+| 21 | [[ Empty Phial ]] | 10 |
+| 22-23 | [[ Tinged Meat ]] | 1 |
 
 ## Quest Rewards
 ### Reward
