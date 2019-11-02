@@ -21,11 +21,12 @@ This is done to make the quest page a bit cleaner.
 | 14 | [[ Mini Whetstone ]] | 2 |
 | 15 | [[ Paintball ]] | 1 |
 | 16 | [[ Paintball ]] | 1 |
-| 16 | [[ Cool Drink ]] | 1 |
-| 16 | [[ Cool Drink ]] | 1 |
-| 16 | [[ Cool Drink ]] | 1 |
-| 16 | [[ Cool Drink ]] | 1 |
-| 17 | [[ Normal S Lv1 ]] | 1 |
-| 18 | [[ Pellet S Lv1 ]] | 10 |
-| 19 | [[ Recov S Lv1 ]] | 5 |
-| 20 | [[ Empty Phial ]] | 10 |
+| 17 | [[ Cool Drink ]] | 1 |
+| 18 | [[ Cool Drink ]] | 1 |
+| 19 | [[ Cool Drink ]] | 1 |
+| 20 | [[ Cool Drink ]] | 1 |
+| 21 | [[ Normal S Lv1 ]] | 1 |
+| 22 | [[ Pellet S Lv1 ]] | 10 |
+| 23 | [[ Recov S Lv1 ]] | 5 |
+| 24 | [[ Poison Coating ]] | 15 |
+| 25 | [[ Empty Phial ]] | 10 |
