@@ -1,4 +1,4 @@
-# Standard Supply Items (Desert)
+# Standard Supply Items (Sandy Plains)
 This is done to make the quest page a bit cleaner.
 
 ## Supply Items
