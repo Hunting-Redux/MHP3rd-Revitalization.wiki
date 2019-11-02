@@ -24,4 +24,5 @@ This is done to make the quest page a bit cleaner.
 | 17 | [[ Normal S Lv1 ]] | 1 |
 | 18 | [[ Pellet S Lv1 ]] | 10 |
 | 19 | [[ Recov S Lv1 ]] | 5 |
-| 20 | [[ Empty Phial ]] | 10 |
+| 20 | [[ Poison Coating ]] | 15 |
+| 21 | [[ Empty Phial ]] | 10 |
