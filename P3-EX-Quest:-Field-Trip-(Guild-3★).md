@@ -43,6 +43,7 @@
 
 | # | Item | Quantity |
 | --- | --- | --- |
+| [[ Standard Supply Items ]] | |
 | 1 | [[ Map ]] | 1 |
 | 2 | [[ Map ]] | 1 |
 | 3 | [[ Map ]] | 1 |
