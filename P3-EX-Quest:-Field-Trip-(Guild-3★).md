@@ -43,7 +43,7 @@
 
 | # | Item | Quantity |
 | --- | --- | --- |
-| [[ Standard Supply Items ]] | |
+| 1-20 | [[ Standard Supply Items ]] | |
 | 21 | [[ Tinged Meat ]] | 1 |
 | 22 | [[ Tinged Meat ]] | 1 |
 
