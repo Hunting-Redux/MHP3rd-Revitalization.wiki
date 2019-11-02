@@ -43,7 +43,16 @@
 
 | # | Item | Quantity |
 | --- | --- | --- |
-| 1-21 | [[ Standard Supply Items (Flooded Forest) ]] | |
+| 1-4 | [[ Map ]] | 1 |
+| 5-8 | [[ First-Aid Med ]] | 3 |
+| 9-12 | [[ Ration ]] | 2 |
+| 13-14 | [[ Mini Whetstone ]] | 2 |
+| 15-16 | [[ Paintball ]] | 1 |
+| 17 | [[ Normal S Lv1 ]] | 1 |
+| 18 | [[ Pellet S Lv1 ]] | 10 |
+| 19 | [[ Recov S Lv1 ]] | 5 |
+| 20 | [[ Poison Coating S ]] | 15 |
+| 21 | [[ Empty Phial ]] | 10 |
 | 22 | [[ Nulberry ]] | 2 |
 | 23 | [[ Nulberry ]] | 2 |
 
