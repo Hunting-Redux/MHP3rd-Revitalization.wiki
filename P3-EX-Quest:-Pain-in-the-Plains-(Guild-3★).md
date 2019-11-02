@@ -6,7 +6,7 @@
 | Title | Pain in the Plains |
 | Locale | Guild 3★ |
 | Key Quest | false |
-| Client | Excited Teacher |
+| Client | Injured Villager |
 | Description | A Great Jaggi accompanied by <br/> its minions were walking <br/> around in a lordly manner. <br/> It is best to let a <br/> professional hunter <br/> to do the job! |
 | Objective | Hunt the [[Great Jaggi]] |
 | Failure | Reward Zero <br/> Time Over |
@@ -44,13 +44,14 @@
 | # | Item | Quantity |
 | --- | --- | --- |
 | 1-16 | [[ Standard Supply Items ]] | |
-| 17 | [[ Normal S Lv1 ]] | 1 |
-| 18 | [[ Pellet S Lv1 ]] | 10 |
-| 19 | [[ Recov S Lv1 ]] | 5 |
-| 20 | [[ Poison Coating S ]] | 15 |
-| 21 | [[ Empty Phial ]] | 10 |
-| 22 | [[ Nulberry ]] | 2 |
-| 23 | [[ Nulberry ]] | 2 |
+| 17-20 | [[ Cool Drink ]] | 1 |
+| 21 | [[ Normal S Lv1 ]] | 1 |
+| 22 | [[ Pellet S Lv1 ]] | 10 |
+| 23 | [[ Recov S Lv1 ]] | 5 |
+| 24 | [[ Poison Coating S ]] | 15 |
+| 25 | [[ Empty Phial ]] | 10 |
+| 26 | [[ Nulberry ]] | 2 |
+| 27 | [[ Nulberry ]] | 2 |
 
 ## Quest Rewards
 ### Reward
