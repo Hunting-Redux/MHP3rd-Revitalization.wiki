@@ -1,6 +1,30 @@
 # Monsters
 
-#### Click on the icon to go to the page.
+### Quick Navigate:
+
+<details>
+    <summary>Large Monsters</summary>
+
+* [Fanged Beasts](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#fanged-beasts)
+* [Fanged Wyverns](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#fanged-wyverns)
+* [Flying Wyverns](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#flying-wyverns)
+* [Brute Wyverns](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#brute-wyverns)
+* [Leviathans](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#leviathans)
+* [Bird Wyverns](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#bird-wyverns)
+
+</details>
+
+<details>
+    <summary>Small Monsters</summary>
+
+* [Bird Wyverns](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#bird-wyverns-1)
+* [Herbivores](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#herbivores)
+* [Lynians](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Monsters#lynians)
+
+</details>
+
+#### Click on the monster icon to go to it's the page.
+
 
 # Large Monsters
 
