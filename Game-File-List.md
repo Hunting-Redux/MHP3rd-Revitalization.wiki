@@ -2,13 +2,10 @@
 
 ### Quick Navigate: 
 
-[Start](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
-<br/>
-[Weapons](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mhp3rd-weapons)
-<br/>
-[Quests](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mhp3rd-quests)
-<br/>
-[Misc](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#misc-work-in-progress)
+* [Start](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
+* [Weapons](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mhp3rd-weapons)
+* [Quests](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mhp3rd-quests)
+* [Misc](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#misc-work-in-progress)
 
 # Armor & Customization
 [Back to Top](https://github.com/Hunting-Redux/MHP3rd-Revitalization/wiki/Game-File-List#mp3rd-hd)
