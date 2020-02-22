@@ -17,7 +17,7 @@
 ## Quest Data
 | Parameter | Value |
 | --- | --- |
-| Location | [[Misty Peaks (Night)]] |
+| Location | [[Misty Peaks]] (Night) |
 | Time Limit | 20 Minutes |
 | Quest Type | [[ Hunting Quest ]] |
 | Special Conditions | none |
