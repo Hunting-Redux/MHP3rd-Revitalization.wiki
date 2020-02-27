@@ -5,7 +5,7 @@
 | Quest ID | 10307 |
 | Title | Sand Brute Barroth! |
 | Locale | Guild 3★ |
-| Key Quest | false |
+| Key Quest | true |
 | Client | Badly-bruised hunter |
 | Description | Anyway, I was too obstinate. <br/> A single blow on the head is <br/> not enough. Instead my butt <br/> got blown sky high. Its to <br/> unpleasant to accept a twice <br/> defeat. Would you challenge it <br/> for me? |
 | Objective | Hunt the [[Great Jaggi]] |
