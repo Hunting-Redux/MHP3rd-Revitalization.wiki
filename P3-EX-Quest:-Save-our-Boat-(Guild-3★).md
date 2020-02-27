@@ -5,7 +5,7 @@
 | Quest ID | 10311 |
 | Title | Save our Boat |
 | Locale | Guild 3★ |
-| Key Quest | false |
+| Key Quest | true |
 | Client | Fisherman |
 | Description | They were hit by its water. <br/> They can't recover much of <br/> their stamina. It's somehting <br/> like their stamina is <br/> unstable! Be careful of this <br/> purple monster! |
 | Objective | Hunt the [[Royal Ludroth]] |
