@@ -27,7 +27,7 @@
 
 | Large Monster | Quantity | Health | Attack | Defense | Stamina | Dimensions | Area |
 | --- | --- |  --- | --- | --- | --- | --- | --- |
-| [[ Great Jaggi ]] | 1 | 2300 | 30 | 30 | 1 | 100 ± 1 | 7 |
+| [[ Great Jaggi ]] | 1 | 2300 | 30 | 30 | 1 | 100 ± 1 | 5 |
 
 | Small Monster |
 | --- |
