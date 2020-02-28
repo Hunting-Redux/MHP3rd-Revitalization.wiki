@@ -27,7 +27,7 @@
 
 | Large Monster | Quantity | Health | Attack | Defense | Stamina | Dimensions | Area |
 | --- | --- |  --- | --- | --- | --- | --- | --- |
-| [[ Barroth ]] | 1 | 4200 | 30 | 30 | 1 | 100 ± 1 | 7 |
+| [[ Barroth ]] | 1 | 4200 | 30 | 30 | 1 | 100 ± 1 | 3 |
 
 | Small Monster |
 | --- |
