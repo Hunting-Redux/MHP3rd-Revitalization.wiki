@@ -11,7 +11,7 @@
 | Objective | Hunt the [[Royal Ludroth]] |
 | Failure | Reward Zero <br/> Time Over |
 | Fee | 400z |
-| Reward | 4800z |
+| Reward | 5000z |
 | Guild Points | 620pts |
 
 ## Quest Data
