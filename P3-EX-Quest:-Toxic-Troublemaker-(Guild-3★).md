@@ -11,7 +11,7 @@
 | Objective | Hunt the [[Great Wroggi]] |
 | Failure | Reward Zero <br/> Time Over |
 | Fee | 300z |
-| Reward | 3600z |
+| Reward | 4000z |
 | Guild Points | 530pts |
 
 ## Quest Data
