@@ -17,7 +17,7 @@
 ## Quest Data
 | Parameter | Value |
 | --- | --- |
-| Location | [[Sandy Plains]] (Day) |
+| Location | [[Sandy Plains]] (Night) |
 | Time Limit | 20 Minutes |
 | Quest Type | [[ Hunting Quest ]] |
 | Special Conditions | none |
