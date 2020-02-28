@@ -8,7 +8,7 @@
 | Key Quest | true |
 | Client | Badly-bruised hunter |
 | Description | Anyway, I was too obstinate. <br/> A single blow on the head is <br/> not enough. Instead my butt <br/> got blown sky high. Its to <br/> unpleasant to accept a twice <br/> defeat. Would you challenge it <br/> for me? |
-| Objective | Hunt the [[Great Jaggi]] |
+| Objective | Hunt the [[Barroth]] |
 | Failure | Reward Zero <br/> Time Over |
 | Fee | 400z |
 | Reward | 5000z |
